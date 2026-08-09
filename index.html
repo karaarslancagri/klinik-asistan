@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — Klinik Asistan</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 5rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #1a1a1a; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6e6; background: #16181c; }
+    a { color: #7ab8ff; }
+    td, th { border-color: #333; }
+  }
+  h1 { font-size: 1.7rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.2rem; }
+  .tarih { color: #666; font-size: .9rem; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  td, th { border: 1px solid #ddd; padding: .5rem .65rem; text-align: left; vertical-align: top; }
+  th { font-weight: 600; }
+  code { font-size: .9em; }
+</style>
+</head>
+<body>
+
+<h1>Gizlilik Politikası</h1>
+<p class="tarih">Klinik Asistan — WhatsApp otomatik yanıt hizmeti · Son güncelleme: 9 Ağustos 2026</p>
+
+<p>Bu politika, <strong>Karaarslan Dijital</strong> tarafından geliştirilen ve kliniklerin WhatsApp
+hattında çalışan <strong>Klinik Asistan</strong> hizmetinde kişisel verilerin nasıl işlendiğini açıklar.</p>
+
+<h2>1. Veri sorumlusu</h2>
+<p>Hizmeti kullanan klinik, kendi hastalarına ait verilerin <strong>veri sorumlusudur</strong>.
+Karaarslan Dijital, kliniğin talimatı doğrultusunda çalışan <strong>veri işleyendir</strong>.
+Bir kliniğin hattına yazdıysanız, talepleriniz için önce ilgili kliniğe başvurun.</p>
+
+<h2>2. İşlenen veriler</h2>
+<table>
+  <tr><th>Veri</th><th>Kaynak</th><th>Amaç</th></tr>
+  <tr><td>Telefon numarası</td><td>WhatsApp</td><td>Mesajı yanıtlamak, konuşmanın devamını tanımak</td></tr>
+  <tr><td>WhatsApp profil adı</td><td>WhatsApp</td><td>Yalnızca sekretere iletilen özet için; yapay zekâ modeline verilmez</td></tr>
+  <tr><td>Mesaj metni</td><td>Siz</td><td>Sorunuzu anlamak ve yanıtlamak</td></tr>
+  <tr><td>Randevu tercihi (gün / saat / hizmet)</td><td>Siz</td><td>Talebi sekretere iletmek</td></tr>
+  <tr><td>Zaman damgası, mesaj kimliği</td><td>Sistem</td><td>Tekrar eden mesajları elemek, kayıt tutmak</td></tr>
+</table>
+
+<p><strong>Özel nitelikli sağlık verisi talep edilmez.</strong> Bot teşhis koymaz, tedavi veya ilaç
+önermez. Tıbbi içerikli sorular otomatik olarak klinik personeline devredilir.
+Mesajınızda kendi isteğinizle paylaştığınız sağlık bilgileri, yalnızca talebinizi
+ilgili personele iletmek için kullanılır.</p>
+
+<h2>3. Aktarım yapılan taraflar</h2>
+<table>
+  <tr><th>Taraf</th><th>Aktarılan</th><th>Neden</th></tr>
+  <tr><td>Meta Platforms (WhatsApp Business Cloud API)</td><td>Mesaj içeriği, telefon numarası</td><td>Mesajın iletilmesi</td></tr>
+  <tr><td>Google (Gemini API)</td><td>Mesaj metni ve son konuşma turları</td><td>Yanıtın üretilmesi</td></tr>
+  <tr><td>Klinik personeli</td><td>Konuşma özeti, iletişim bilgisi</td><td>Devredilen taleplerin karşılanması</td></tr>
+</table>
+<p>Veriler reklam amacıyla kullanılmaz, üçüncü taraflara satılmaz.</p>
+
+<h2>4. Saklama süresi</h2>
+<ul>
+  <li><strong>Konuşma hafızası:</strong> son etkileşimden itibaren 1 saat, ardından silinir.</li>
+  <li><strong>Mesaj kimlikleri</strong> (tekrar koruması): 24 saat.</li>
+  <li><strong>Klinik kayıt tablosu:</strong> klinik bu özelliği açtıysa, kliniğin kendi saklama
+      politikası geçerlidir.</li>
+</ul>
+
+<h2>5. Güvenlik</h2>
+<p>Gelen istekler HMAC-SHA256 imzasıyla doğrulanır; imzası geçersiz istekler işlenmez.
+Erişim anahtarları uygulama dışında, şifrelenmiş olarak tutulur. Bot yanıtları
+gönderilmeden önce fiyat, bağlantı ve iletişim bilgisi açısından otomatik denetimden geçer.</p>
+
+<h2>6. Haklarınız (KVKK m. 11)</h2>
+<p>Kişisel verilerinizin işlenip işlenmediğini öğrenme, düzeltilmesini veya silinmesini
+isteme ve işlemeye itiraz etme hakkına sahipsiniz. Başvurunuzu ilgili kliniğe veya
+aşağıdaki adrese iletebilirsiniz.</p>
+
+<h2>7. Hizmeti durdurmak</h2>
+<p>Bot ile iletişimi kesmek için WhatsApp üzerinden numarayı engellemeniz yeterlidir.
+Kayıtlarınızın silinmesini istiyorsanız aşağıdaki adrese yazın.</p>
+
+<h2>8. İletişim</h2>
+<p>Karaarslan Dijital<br>
+<a href="mailto:karaarslancagri1@gmail.com">karaarslancagri1@gmail.com</a></p>
+
+<h2>9. Değişiklikler</h2>
+<p>Bu politika güncellenebilir. Güncel sürüm her zaman bu adreste yayımlanır ve
+yukarıdaki tarih değiştirilir.</p>
+
+</body>
+</html>
